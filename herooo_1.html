@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Plus Ultra | La Forja del Héroe Filósofo</title>
+    <style>
+        body { 
+            background-color: #0d1117; 
+            color: #e2e8f0; 
+            font-family: 'Georgia', serif; 
+            text-align: center; 
+            padding: 50px 20px;
+            line-height: 1.8;
+            margin: 0;
+        }
+        
+        .container { max-width: 800px; margin: auto; }
+        
+        h1 { 
+            color: #f97316; 
+            font-size: 3.5rem; 
+            text-shadow: 3px 3px 0px #000, 0 0 20px rgba(249, 115, 22, 0.5); 
+            margin-bottom: 5px;
+            font-family: 'Arial Black', sans-serif; 
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #94a3b8;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 50px;
+        }
+
+        .box { 
+            background: #161b22; 
+            border-top: 2px solid #334155;
+            border-bottom: 2px solid #334155;
+            padding: 40px; 
+            margin: 40px auto; 
+            text-align: justify; 
+            position: relative;
+        }
+
+        .box::before, .box::after {
+            content: "✧";
+            color: #0ea5e9; 
+            position: absolute;
+            font-size: 1.5rem;
+        }
+        .box::before { top: 10px; left: 10px; }
+        .box::after { bottom: 10px; right: 10px; }
+
+        h2 { 
+            color: #0ea5e9; 
+            margin-top: 0; 
+            font-size: 2rem; 
+            border-bottom: 1px solid #0ea5e9;
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+        
+        .video-card {
+            background: #000;
+            padding: 15px;
+            border-radius: 10px;
+            border: 2px solid #f97316;
+            box-shadow: 0 0 30px rgba(249, 115, 22, 0.2);
+            margin: 50px 0;
+            position: relative;
+        }
+        
+        .video-label {
+            position: absolute;
+            top: -15px;
+            left: 20px;
+            background: #f97316;
+            color: #000;
+            padding: 5px 15px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            border-radius: 5px;
+            text-transform: uppercase;
+        }
+
+        video { width: 100%; border-radius: 5px; }
+
+        .socratic-quote {
+            font-style: italic;
+            color: #94a3b8;
+            margin-top: 60px;
+            font-size: 1.3rem;
+            border-left: 5px solid #0ea5e9;
+            padding-left: 20px;
+            display: inline-block;
+            text-align: left;
+        }
+
+        .highlight-orange { color: #f97316; font-weight: bold; }
+        .highlight-blue { color: #0ea5e9; font-weight: bold; }
+        
+        footer { margin-top: 80px; color: #334155; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>BOKU NO HERO</h1>
+        <p class="subtitle">LA FORJA DEL HÉROE FILÓSOFO</p>
+
+        <div class="box">
+            <h2>I. La Paradoja de la Fuerza</h2>
+            <p>Se nos enseña que el poder es una manifestación externa, un "don". Pero, <span class="highlight-blue">¿es la verdadera fuerza la capacidad de mover montañas, o la voluntad de mover la propia mente?</span></p>
+            <p>Sócrates nos diría que el ignorante se rinde ante la primera montaña, creyéndola inamovible. El héroe comprende que la montaña no es el obstáculo, sino el camino. <span class="highlight-orange">Renunciar al esfuerzo es renunciar a la propia existencia</span>.</p>
+        </div>
+
+        <div class="video-card">
+            <div class="video-label">Visualización I: La Ola del Esfuerzo</div>
+            <video controls>
+                <source src="video_ola.mp4" type="video/mp4">
+                Tu navegador no encuentra el video.
+            </video>
+        </div>
+
+        <div class="box">
+            <h2>II. El Conocimiento y la Resiliencia</h2>
+            <p>"Solo sé que no sé nada". Esta aceptación es el primer paso para dominar cualquier técnica. El héroe que se rinde porque "no sabe cómo" es aquel que prefiere la comodidad de la oscuridad. <span class="highlight-blue">Caer no es fracasar; fracasar es decidir permanecer en el suelo.</span></p>
+        </div>
+
+        <div class="video-card" style="border-color: #0ea5e9; box-shadow: 0 0 30px rgba(14, 165, 233, 0.2);">
+            <div class="video-label" style="background: #0ea5e9;">Visualización II: El Despertar</div>
+            <video controls>
+                <source src="hero_2.mp4" type="video/mp4">
+                Tu navegador no encuentra el video.
+            </video>
+        </div>
+
+        <div class="socratic-quote">
+            "Una vida sin examen no vale la pena ser vivida... <br>
+            y una vida sin <span class="highlight-orange">esfuerzo</span> no vale la pena ser llamada <span class="highlight-blue">heroica</span>." <br>
+            <span style="font-size: 2.5rem; color: white; font-style: normal; font-weight: 900; letter-spacing: 5px;">PLUS ULTRA</span>
+        </div>
+
+    </div>
+
+    <footer>Reflexión Filosófica | Hecho por un Héroe en formación</footer>
+
+</body>
+</html>
